@@ -1,0 +1,5 @@
+# 2:1 Multiplexer (MUX) – Verilog Project
+
+Simple Verilog implementation of 2x1 MUX.
+Y = A when S = 0  
+Y = B when S = 1
